@@ -1,9 +1,5 @@
 # 0006 — Audio post-processing renders stems, not NLE-native filters
 
-## Status
-
-Proposed.
-
 ## Context
 
 After the cut is assembled, Hollywood will condition the audio so the rough
