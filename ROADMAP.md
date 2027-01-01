@@ -199,6 +199,9 @@ stage).
 
 ## Not epic
 
+- [x] Remove review labels from the audio, framing and sync ADRs -
+      [#80](https://github.com/dataclique/hollywood/issues/80)
+      ([#81](https://github.com/dataclique/hollywood/pull/81))
 - [ ] GitButler stack-footer tooling (`gitbutler-stack` / `pr-stack-footer`)
       ported from the house template
 - [ ] Multicam (`<mc-clip>`) export
