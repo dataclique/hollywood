@@ -1,9 +1,5 @@
 # 0007 — Auto-framing emits NLE-native keyframed transforms, not baked video
 
-## Status
-
-Proposed.
-
 ## Context
 
 Once clips are assembled into one scene, Hollywood will add camera-style motion

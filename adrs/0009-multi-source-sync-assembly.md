@@ -1,9 +1,5 @@
 # 0009 — Multi-source ingest, cross-source sync, and multi-track assembly
 
-## Status
-
-Proposed.
-
 ## Context
 
 Hollywood's purpose includes synchronizing audio from **multiple sources** (a
